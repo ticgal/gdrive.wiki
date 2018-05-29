@@ -22,5 +22,7 @@ Este plugin permite subir cualquier numero de archivos a las peticiones de GLPI 
 7. En **ID de cliente de OAuth** establecer permisos para el dominio (no acepta IP)
 8. En el menú izquierda ir a **IAM y administración > Configuración**
 9. Copiar **Numero del proyecto** a *appId*
+# Galego
+Este complemento permitelle cargar calquera numero de ficheiros as peticions de GLPI desde Google Drive
 
 
