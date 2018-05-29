@@ -23,6 +23,16 @@ Este plugin permite subir cualquier numero de archivos a las peticiones de GLPI 
 8. En el menú izquierda ir a **IAM y administración > Configuración**
 9. Copiar **Numero del proyecto** a *appId*
 # Galego
-Este complemento permitelle cargar calquera numero de ficheiros as peticions de GLPI desde Google Drive
+Este complemento permítelle cargar calquera numero de ficheiros as peticións de GLPI desde Google Drive
+## Obter chaves
+1. Rexistrarse en [Google Developers](https://console.developers.google.com)
+2. Rexistrar un proxecto novo
+3. Engadir ao proxecto **Google Picker API** e **Google Drive API**
+4. No menú da esquerda vai a **APIs e servicios > Credenciales**
+5. Crear **Clave de API** e copialo en *developerKey*
+6. Crear **ID de cliente de OAuth** e copialo en *clientId*
+7. No **ID de cliente de OAuth** establecer permisos para o dominio (non acepta IP)
+8. No menú esquerda vai a **IAM e administración > Configuración**
+9. Copiar **Numero do proxecto** a *appId*
 
 
