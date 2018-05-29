@@ -1,4 +1,26 @@
-English
+# English
 This plugin allows GLPi tickets to upload any number of files from Google Drive.
+## 
+1. Sign in [Google Developers](https://console.developers.google.com)
+2. Create new project
+3. Add to the project **GOOGLE Picker API** and **Google Drive API**
+4. In the left menu go to **APIs & services > Credentials**
+5. Create **API key** and copy to *developerKey*
+6. Create **OAuth customer ID** and copy to *clientId*
+7. In **OAuth customer ID** set permissions for the domain (not IP)
+8. In the left menu go to **IAM & Admin > Settings**
+9. Copy **Project number** to *appId*
+# Español
+Este plugin permite subir cualquier numero de archivos a las peticiones de GLPI desde Google Drive
+## Obtener claves
+1. Registrarse en [Google Developers](https://console.developers.google.com)
+2. Dar de alta un proyecto nuevo
+3. Añadir al proyecto **Google Picker API** y **Google Drive API**
+4. En el menú izquierda ir a **APIs y servicios > Credenciales**
+5. Crear **Clave de API** y copiarla a *developerKey*
+6. Crear **ID de cliente de OAuth** y copiarlo a *clientId*
+7. En **ID de cliente de OAuth** establecer permisos para el dominio (no acepta IP)
+8. En el menú izquierda ir a **IAM y administración > Configuración**
+9. Copiar **Numero del proyecto** a *appId*
 
 
