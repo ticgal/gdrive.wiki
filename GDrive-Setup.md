@@ -1,5 +1,8 @@
 # English
-This plugin allows GLPi tickets to upload any number of files from Google Drive.
+GDrive allows GLPi tickets to upload any number of files from Google Drive.
+
+To install GDrive proceed as any other GLPi plugin.
+After install, the setup would need 3 keys. Follow the steps bellow to get them:
 ## 
 1. Sign in [Google Developers](https://console.developers.google.com)
 2. Create new project
@@ -10,20 +13,11 @@ This plugin allows GLPi tickets to upload any number of files from Google Drive.
 7. In **OAuth customer ID** set permissions for the domain (not IP)
 8. In the left menu go to **IAM & Admin > Settings**
 9. Copy **Project number** to *appId*
-# Español
-Este plugin permite subir cualquier numero de archivos a las peticiones de GLPI desde Google Drive
-## Obtener claves
-1. Registrarse en [Google Developers](https://console.developers.google.com)
-2. Dar de alta un proyecto nuevo
-3. Añadir al proyecto **Google Picker API** y **Google Drive API**
-4. En el menú izquierda ir a **APIs y servicios > Credenciales**
-5. Crear **Clave de API** y copiarla a *developerKey*
-6. Crear **ID de cliente de OAuth** y copiarlo a *clientId*
-7. En **ID de cliente de OAuth** establecer permisos para el dominio (no acepta IP)
-8. En el menú izquierda ir a **IAM y administración > Configuración**
-9. Copiar **Numero del proyecto** a *appId*
+
 # Galego
-Este complemento permítelle cargar calquera numero de ficheiros as peticións de GLPI desde Google Drive
+Este complemento permítelle cargar calquera numero de ficheiros ás peticións de GLPI desde Google Drive
+Para instalar GDrive utiliza o xeito habitual de instalación de módulos (plugins) en GLPi.
+Despois da instalación, precisarás de 3 chaves para configuralo. Segue os pasos a continuación para obtelas:
 ## Obter chaves
 1. Rexistrarse en [Google Developers](https://console.developers.google.com)
 2. Rexistrar un proxecto novo
@@ -35,4 +29,17 @@ Este complemento permítelle cargar calquera numero de ficheiros as peticións d
 8. No menú esquerda vai a **IAM e administración > Configuración**
 9. Copiar **Numero do proxecto** a *appId*
 
-
+# Español
+Este plugin permite subir cualquier numero de archivos a las peticiones de GLPI desde Google Drive
+Instala GDrive utilizando los pasos habituales para los plugins en GLPi.
+Despues de la instalación, necesitarás 3 llaves claves para configurarlo. Sigue los pasos para obtenerlas:
+## Obtener claves
+1. Registrarse en [Google Developers](https://console.developers.google.com)
+2. Dar de alta un proyecto nuevo
+3. Añadir al proyecto **Google Picker API** y **Google Drive API**
+4. En el menú izquierda ir a **APIs y servicios > Credenciales**
+5. Crear **Clave de API** y copiarla a *developerKey*
+6. Crear **ID de cliente de OAuth** y copiarlo a *clientId*
+7. En **ID de cliente de OAuth** establecer permisos para el dominio (no acepta IP)
+8. En el menú izquierda ir a **IAM y administración > Configuración**
+9. Copiar **Numero del proyecto** a *appId*
