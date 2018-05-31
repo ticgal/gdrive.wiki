@@ -5,4 +5,3 @@
 <img src="https://github.com/ticgal/GDrive/blob/multimedia/GLPi-GDrive-Plugin-Screenshot-2.png" height="500px" width="1000px"/>
 <hr>
 <img src="https://github.com/ticgal/GDrive/blob/multimedia/GLPi-GDrive-Plugin-Screenshot-3.png" height="500px" width="1000px"/>
-[GDrive setup](https://github.com/ticgal/GDrive/wiki/GDrive-Setup)
